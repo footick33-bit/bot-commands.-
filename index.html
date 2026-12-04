@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Справочник команд бота</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#10131c;color:#eef1fa;font-family:Arial,sans-serif;line-height:1.6}
+header{padding:35px 18px;text-align:center;background:linear-gradient(135deg,#202c50,#182039)}
+header h1{font-size:25px;margin:0 0 8px}
+header p{color:#c3cbe0;margin:0}
+main{max-width:850px;margin:22px auto;padding:0 14px}
+.search{width:100%;padding:15px;border-radius:12px;border:1px solid #39435e;background:#1b2233;color:white;font-size:16px;margin-bottom:20px}
+section{background:#1a2030;border:1px solid #303a52;border-radius:14px;padding:18px;margin-bottom:16px}
+h2{font-size:19px;margin:0 0 14px;color:#a9c5ff}
+.command{padding:11px 0;border-bottom:1px solid #30394c}
+.command:last-child{border:0}
+.command b{color:#fff;font-size:16px}
+.command p{margin:4px 0 0;color:#c1c8d8;font-size:14px}
+.info{color:#c1c8d8}
+footer{text-align:center;padding:25px;color:#8993a9;font-size:13px}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<header>
+<h1>📚 ПОЛНЫЙ СПРАВОЧНИК КОМАНД БОТА</h1>
+<p>Команды и возможности нашего сервера</p>
+</header>
+<main>
+<input class="search" id="search" placeholder="🔎 Поиск команды..." oninput="searchCommands()">
+
+<section>
+<h2>👤 1. ОСНОВНЫЕ КОМАНДЫ ИГРОКОВ</h2>
+<div class="command"><b>команды</b><p>Показывает основные команды и ссылку на полный справочник.</p></div>
+<div class="command"><b>жалоба</b><p>Позволяет подать жалобу на игрока или администратора.</p></div>
+<div class="command"><b>вопрос</b><p>Позволяет задать вопрос администрации.</p></div>
+<div class="command"><b>идея</b><p>Позволяет предложить новую функцию или улучшение сервера.</p></div>
+<div class="command"><b>апелляция</b><p>Позволяет обжаловать выданное наказание.</p></div>
+<div class="command"><b>правила</b><p>Показывает правила сервера.</p></div>
+<div class="command"><b>отмена</b><p>Отменяет заполнение текущего обращения.</p></div>
+</section>
+
+<section>
+<h2>🛡️ 2. КОМАНДЫ АДМИНИСТРАЦИИ</h2>
+<div class="command"><b>состав администрации</b><p>Показывает действующий состав администрации и должности.</p></div>
+<div class="command"><b>логи</b><p>Просмотр журнала действий администрации при наличии прав.</p></div>
+<div class="command"><b>статус</b><p>Показывает текущий статус бота и сервера.</p></div>
+<div class="command"><b>заметки</b><p>Открывает систему административных заметок.</p></div>
+<div class="command"><b>настройки</b><p>Открывает панель управления настройками бота.</p></div>
+<div class="command"><b>техобслуживание</b><p>Управление режимом технического обслуживания.</p></div>
+<div class="command"><b>режим сна</b><p>Управление режимом сна бота.</p></div>
+<div class="command"><b>модерация</b><p>Управление автоматической модерацией.</p></div>
+<div class="command"><b>тревога</b><p>Управление системой мониторинга подозрительной активности.</p></div>
+</section>
+
+<section>
+<h2>⚖️ 3. МОДЕРАЦИЯ</h2>
+<p class="info">Команды доступны администрации с соответствующими полномочиями.</p>
+<div class="command"><b>бан</b><p>Выдаёт постоянную блокировку участнику.</p></div>
+<div class="command"><b>разбан</b><p>Снимает ранее выданную блокировку.</p></div>
+<div class="command"><b>мут</b><p>Ограничивает возможность отправлять сообщения на определённое время.</p></div>
+<div class="command"><b>размут</b><p>Снимает ограничение на отправку сообщений.</p></div>
+<div class="command"><b>кик</b><p>Удаляет участника из чата.</p></div>
+<div class="command"><b>варн</b><p>Выдаёт предупреждение за нарушение правил.</p></div>
+<div class="command"><b>снять варн</b><p>Снимает предупреждение с участника.</p></div>
+<div class="command"><b>варны</b><p>Показывает список предупреждений участника.</p></div>
+</section>
+
+<section>
+<h2>👥 4. УПРАВЛЕНИЕ ПЕРСОНАЛОМ</h2>
+<p class="info">Доступно только уполномоченным администраторам.</p>
+<div class="command"><b>назначить администратора</b><p>Назначает участника администратором.</p></div>
+<div class="command"><b>снять администратора</b><p>Снимает административные полномочия.</p></div>
+<div class="command"><b>назначить модератора</b><p>Назначает участника модератором.</p></div>
+<div class="command"><b>снять модератора</b><p>Снимает полномочия модератора.</p></div>
+<div class="command"><b>назначить техотдел</b><p>Назначает участника сотрудником технического отдела.</p></div>
+<div class="command"><b>снять техотдел</b><p>Снимает участника с должности в техническом отделе.</p></div>
+<div class="command"><b>назначить главного</b><p>Назначает главного администратора при наличии необходимых прав.</p></div>
+</section>
+
+<section>
+<h2>📩 5. ОБРАЩЕНИЯ К АДМИНИСТРАЦИИ</h2>
+<p class="info">Обращения можно отправлять двумя способами:</p>
+<p class="info">1. Написать соответствующее слово в чате сервера.<br>2. Открыть личные сообщения бота и выбрать нужную кнопку.</p>
+<p class="info">После заполнения обращение поступает администрации.</p>
+<div class="command"><b>🟡 Ожидает рассмотрения</b><p>Обращение ещё не рассмотрено.</p></div>
+<div class="command"><b>🟢 Принято</b><p>Обращение принято администрацией.</p></div>
+<div class="command"><b>🔴 Отклонено</b><p>Обращение отклонено.</p></div>
+<div class="command"><b>🔵 Получен ответ</b><p>Администрация отправила ответ автору.</p></div>
+<p class="info">Администрация может принять обращение, отклонить его или отправить личный ответ автору.</p>
+</section>
+
+<section>
+<h2>📌 6. ВАЖНАЯ ИНФОРМАЦИЯ</h2>
+<p class="info">• Не злоупотребляйте командами и системой обращений.</p>
+<p class="info">• Жалобы должны содержать конкретную причину и описание ситуации.</p>
+<p class="info">• За ложные жалобы и злоупотребления могут применяться санкции.</p>
+<p class="info">• Администрация рассматривает обращения по мере возможности.</p>
+<p class="info">• Некоторые команды доступны только сотрудникам с соответствующими правами.</p>
+</section>
+</main>
+<footer>С уважением, администрация сервера.</footer>
+<script>
+function searchCommands(){
+ const q=document.getElementById('search').value.toLowerCase();
+ document.querySelectorAll('section').forEach(section=>{
+  let found=0;
+  section.querySelectorAll('.command').forEach(item=>{
+   const match=item.innerText.toLowerCase().includes(q);
+   item.classList.toggle('hidden',!match);
+   if(match)found++;
+  });
+  const info=section.querySelectorAll(':scope > .info');
+  section.classList.toggle('hidden',q!==''&&found===0&&
+   !Array.from(info).some(el=>el.innerText.toLowerCase().includes(q)));
+ });
+}
+</script>
+</body>
+</html>
